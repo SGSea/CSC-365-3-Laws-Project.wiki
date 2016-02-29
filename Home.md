@@ -1,3 +1,5 @@
+<https://github.com/SGSea/CSC-365-3-Laws-Project/blob/db07ab5c273ef12fb6c0fd699b6f85f5e2cc30b8/Poster.Draft.pdf>
+
 ##GOALS     
 At the core of this project is an realization that our society is growing increasingly integrated with various robots that fulfill certain tasks. As technology advances, we could potentially see robotic law enforcement agents (traffic cams, toll booths, already sort of fill this). Or, even scarier, robotic soldiers (Drones already fill this to an extent, but are often human controlled). The idea behind this project is to implement a rudimentary version of a robot that follows Isaac Asimov’s three laws of robotics.
 
