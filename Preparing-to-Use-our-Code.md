@@ -1,6 +1,9 @@
 #Welcome to the CSC-365-3-Laws-Project wiki!
 
-To use the code for our project, you will need several packages. Please make use of the following download dialogue in your Linux terminal.
+
+In order to run the code, you will need to create a catkin workspace ([here](http://wiki.ros.org/catkin/Tutorials/create_a_workspace)) and a catkin package ([here](http://wiki.ros.org/ROS/Tutorials/catkin/CreatingPackage)). We recommend naming these in a way that indicates their contents.
+
+To use the code for our project, you will need several packages. Please make use of the following download dialogue in your Linux terminal. You will want to be inside the src file of your package!
 
 ###This is for the code in warn.py     
 sudo apt-get -y install python-pip    
