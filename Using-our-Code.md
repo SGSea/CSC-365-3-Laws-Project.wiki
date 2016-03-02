@@ -17,6 +17,6 @@ In a new terminal, you can follow the same steps and switch out the command
 **roslaunch your_package changed.launch**  
 with  
 **roslaunch your_package motion.launch**.
-Though the **motion** package is not yet functional, the source code is still available.
+Though the **motion** package is not yet functional, the source code is still available for examination and modification.
 
  
